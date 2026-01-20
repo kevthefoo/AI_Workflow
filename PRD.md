@@ -61,18 +61,19 @@ StrictTask
 
 ## 2.1 Frontend
 
-* Framework: React
-* Styling: Plain CSS
-* Build: Vite
+* Framework: Next.js
+* Styling: TailwindCSS
+* Build: Next.js built-in (Turbopack)
 
 ## 2.2 Backend
 
 * Runtime: Node.js
 * Framework: Express
+* Auth: Clerk
 
 ## 2.3 Database
 
-* SQLite
+* Supabase
 
 ## 2.4 Deployment
 
